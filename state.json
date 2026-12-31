@@ -1,0 +1,12 @@
+{
+  "issue": 1,
+  "task": "Implement password reset",
+  "status": "in_progress",
+  "completed": [],
+  "pending": [
+    "Create password reset API",
+    "Add token expiration",
+    "Add tests"
+  ],
+  "last_successful_step": null
+}
